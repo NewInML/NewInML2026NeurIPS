@@ -262,6 +262,19 @@
             color: #888;
         }
         .panel-tbd-box p { margin: 6px 0; }
+
+        /* Schedule */
+        .schedule-list { max-width: 760px; margin: 0 auto; }
+        .schedule-row {
+            display: flex; align-items: baseline; gap: 18px;
+            padding: 14px 18px; margin: 10px 0;
+            background: #fff; border-radius: 12px;
+            border-left: 5px solid #764ba2;
+            box-shadow: 0 3px 14px rgba(118,75,162,0.12);
+        }
+        .schedule-row.networking { border-left-color: #667eea; background: #f5f3fb; }
+        .schedule-time { flex: 0 0 135px; font-weight: 700; color: #5a3782; }
+        .schedule-item { color: #333; }
     </style>
 </head>
 
@@ -493,6 +506,28 @@
                                                     <p class="person-affil">Allen Institute for AI</p>
                                                 </div>
 
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- ===== Section 4: Schedule ===== -->
+                                <div class="et_pb_section et_section_regular">
+                                    <div class="et_pb_row">
+                                        <div class="et_pb_column et_pb_column_4_4 et_pb_css_mix_blend_mode_passthrough et-last-child">
+                                            <div class="et_pb_module et_pb_text et_pb_text_align_left et_pb_bg_layout_light">
+                                                <div class="et_pb_text_inner">
+                                                    <h1><b>Schedule</b></h1>
+                                                    <p style="color:#555; margin-bottom:18px;">December 11, 2026 &nbsp;|&nbsp; Room 153, Palais des congrès, Paris</p>
+                                                    <div class="schedule-list">
+                                                        <div class="schedule-row"><span class="schedule-time">1:00&ndash;1:30&nbsp;pm</span><span class="schedule-item"><b>Welcoming notes</b> from the organizers</span></div>
+                                                        <div class="schedule-row"><span class="schedule-time">1:30&ndash;2:15&nbsp;pm</span><span class="schedule-item"><b>Judah Goldfeder</b></span></div>
+                                                        <div class="schedule-row"><span class="schedule-time">2:20&ndash;3:05&nbsp;pm</span><span class="schedule-item"><b>Zhijing Jin</b></span></div>
+                                                        <div class="schedule-row"><span class="schedule-time">3:20&ndash;4:20&nbsp;pm</span><span class="schedule-item"><b>Stella Biderman</b></span></div>
+                                                        <div class="schedule-row networking"><span class="schedule-time">4:30&ndash;5:30&nbsp;pm</span><span class="schedule-item"><b>Networking session</b></span></div>
+                                                        <div class="schedule-row"><span class="schedule-time">5:30&ndash;6:00&nbsp;pm</span><span class="schedule-item"><b>Nathan Lambert</b> &mdash; talk + Q&amp;A <span class="speaker-badge badge-remote">Remote</span></span></div>
+                                                    </div>
+                                                </div>
                                             </div>
                                         </div>
                                     </div>
